@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Style Store",
+  "description": "An e-commerce storefront featuring an AI-powered search and a conversational chatbot to help users find the perfect products. Products are highlighted based on natural language search queries, and a friendly AI assistant is available to answer questions and provide shopping advice.",
+  "requestFramePermissions": []
+}
